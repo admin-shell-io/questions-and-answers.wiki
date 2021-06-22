@@ -1,6 +1,7 @@
 Asset Administration Shell Body of Knowledge (AASBOK)
 
 # Specification papers
+Reading guide
 ## Meta-model
 ## Standardized submodels
 ## Security
