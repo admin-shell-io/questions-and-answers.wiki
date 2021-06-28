@@ -9,9 +9,10 @@ Reading guide
 # ID repository (https://github.com/admin-shell-io/id)
 
 # Tools and SDKs <!-- overview based on https://www.iiconsortium.org/pdf/2021_March_JoI_Open_Source_Drives_Digital_Twin_SA.pdf -->
-## Tools
-* [AASX Package Explorer](https://github.com/admin-shell-io/aasx-package-explorer) (EPLv2; C#)
-* [AASX Server](hhttps://github.com/admin-shell-io/aasx-server) (EPLv2; C#)
+## Tools (which meta-model level, which interfaces (AASX (XML, JSON), OPC UA, RESTful), infrastructure (registry)... )
+* [AASX Package Explorer](https://github.com/admin-shell-io/aasx-package-explorer) (EPLv2; C#) 
+* [AASX Server](https://github.com/admin-shell-io/aasx-server) (EPLv2; C#)
+* [Lenze's Web AAS Client](...)
 
 ## SDKs
 * [Eclipse BaSyx](https://www.eclipse.org/basyx/) (EPLv2; C++, Java, C#)
