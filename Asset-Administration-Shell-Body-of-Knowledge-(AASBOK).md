@@ -12,10 +12,10 @@ Reading guide
 ## Tools (which meta-model level, which interfaces (AASX (XML, JSON), OPC UA, RESTful), infrastructure (registry)... )
 * [AASX Package Explorer](https://github.com/admin-shell-io/aasx-package-explorer) (EPLv2; C#) 
 * [AASX Server](https://github.com/admin-shell-io/aasx-server) (EPLv2; C#)
-* [Lenze's Web AAS Client](...)
+* [Web AAS Client](https://github.com/admin-shell-io/web-aas-client) (Apache License 2.0, JavaScript)
 
 ## SDKs
-* [Eclipse BaSyx](https://www.eclipse.org/basyx/) (EPLv2; C++, Java, C#)
+* [Eclipse BaSyx](https://www.eclipse.org/basyx/) (EPLv2; Java, C++, C#)
 * [Nova AAS](https://gitlab.com/novaas/catalog/nova-school-of-science-and-technology/novaas/) (EUPL; JavaScript/Node Red)
 * [PyI40AAS](https://git.rwth-aachen.de/acplt/pyi40aas) (EPLv2; Python)
 * [SAP i40-aas](https://github.com/SAP/i40-aas) (APL-v2; JavaScript)
