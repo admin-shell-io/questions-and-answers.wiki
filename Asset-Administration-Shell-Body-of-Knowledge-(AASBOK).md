@@ -1,7 +1,7 @@
 Asset Administration Shell Body of Knowledge (AASBOK)
 
 # Specification papers
-## Introductory material 
+## Onboarding material 
 * [AAS specification reading guide (04.20)](https://www.plattform-i40.de/PI40/Redaktion/EN/Downloads/Publikation/Asset_Administration_Shell_Reading_Guide.html)
 * [AAS from technical perspective (04.21)](https://www.plattform-i40.de/PI40/Redaktion/EN/Downloads/Publikation/2021_What-is-the-AAS.html)
 ## Core specifications
